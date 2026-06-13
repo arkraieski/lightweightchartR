@@ -20,6 +20,7 @@ keeping the data pipeline familiar.
 Instead of building chart specs by hand, you can do this:
 
 ``` r
+
 library(quantmod)
 library(lightweightchartR)
 
@@ -51,6 +52,7 @@ SPY |>
 ## Example
 
 ``` r
+
 library(quantmod)
 library(lightweightchartR)
 
@@ -70,6 +72,7 @@ For users migrating from
 there is also a compact wrapper:
 
 ``` r
+
 chart_series_lwc(
   AAPL,
   theme = "dark",
@@ -82,6 +85,7 @@ chart_series_lwc(
 Install from GitHub once the repository is published:
 
 ``` r
+
 pak::pak("arkraieski/lightweightchartR")
 ```
 

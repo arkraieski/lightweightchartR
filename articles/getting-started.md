@@ -13,6 +13,7 @@ The package is built around a simple idea:
 ## Load packages
 
 ``` r
+
 library(quantmod)
 #> Loading required package: xts
 #> Loading required package: zoo
@@ -33,18 +34,19 @@ library(lightweightchartR)
 We’ll use Apple price data from Yahoo Finance.
 
 ``` r
+
 getSymbols("AAPL", from = "2024-01-01", auto.assign = TRUE)
 #> [1] "AAPL"
 
 aapl <- AAPL
 head(aapl)
 #>            AAPL.Open AAPL.High AAPL.Low AAPL.Close AAPL.Volume AAPL.Adjusted
-#> 2024-01-02    187.15    188.44   183.89     185.64    82488700      183.7313
-#> 2024-01-03    184.22    185.88   183.43     184.25    58414500      182.3556
-#> 2024-01-04    182.15    183.09   180.88     181.91    71983600      180.0397
-#> 2024-01-05    181.99    182.76   180.17     181.18    62379700      179.3172
-#> 2024-01-08    182.09    185.60   181.50     185.56    59144500      183.6521
-#> 2024-01-09    183.92    185.15   182.73     185.14    42841800      183.2364
+#> 2024-01-02    187.15    188.44   183.89     185.64    82488700      183.5622
+#> 2024-01-03    184.22    185.88   183.43     184.25    58414500      182.1878
+#> 2024-01-04    182.15    183.09   180.88     181.91    71983600      179.8739
+#> 2024-01-05    181.99    182.76   180.17     181.18    62379700      179.1521
+#> 2024-01-08    182.09    185.60   181.50     185.56    59144500      183.4831
+#> 2024-01-09    183.92    185.15   182.73     185.14    42841800      183.0678
 ```
 
 ## Create a basic chart
@@ -54,6 +56,7 @@ If your data has OHLC columns,
 will automatically choose a candlestick chart.
 
 ``` r
+
 aapl |>
   lwc_chart(theme = "dark", name = "AAPL")
 ```
@@ -63,6 +66,7 @@ aapl |>
 You can layer additional series with a pipe-first workflow.
 
 ``` r
+
 aapl |>
   lwc_chart(theme = "dark", name = "AAPL") |>
   add_volume() |>
@@ -82,6 +86,7 @@ By default:
 Indicators like RSI can go into their own pane.
 
 ``` r
+
 aapl |>
   lwc_chart(theme = "dark", name = "AAPL") |>
   add_volume() |>
@@ -97,6 +102,7 @@ If you’re coming from
 the package also includes a compact compatibility wrapper.
 
 ``` r
+
 chart_series_lwc(
   aapl,
   theme = "dark",
@@ -111,6 +117,7 @@ also lets you control chart-wide behavior such as widget height and
 technical-analysis hover tooltips.
 
 ``` r
+
 aapl |>
   lwc_chart(
     theme = "dark",

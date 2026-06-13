@@ -1,8 +1,8 @@
 dependencies:
   - name: lightweight-charts
-    version: 5.0.0
+    version: 5.2.0
     src: htmlwidgets/lib/lwc
-    script: lwc.js
+    script: lightweight-charts.standalone.production.js
   - name: lightweightchartR-binding
     version: 0.1.5
     src: htmlwidgets
