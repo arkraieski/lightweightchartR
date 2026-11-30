@@ -82,7 +82,7 @@ chart_series_lwc(
 
 ## Installation
 
-Install from GitHub once the repository is published:
+Install from GitHub:
 
 ``` r
 
