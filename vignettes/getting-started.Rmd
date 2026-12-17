@@ -32,10 +32,10 @@ library(lightweightchartR)
 
 ## Download some market data
 
-We'll use Apple price data from Yahoo Finance.
+We'll use Apple price data from Yahoo Finance for calendar year 2024.
 
 ```{r}
-getSymbols("AAPL", from = "2024-01-01", auto.assign = TRUE)
+getSymbols("AAPL", from = "2024-01-01", to = "2025-01-01", auto.assign = TRUE)
 
 aapl <- AAPL
 head(aapl)
