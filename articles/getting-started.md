@@ -31,18 +31,18 @@ library(lightweightchartR)
 
 ## Download some market data
 
-We’ll use Apple price data from Yahoo Finance.
+We’ll use Apple price data from Yahoo Finance for calendar year 2024.
 
 ``` r
 
-getSymbols("AAPL", from = "2024-01-01", auto.assign = TRUE)
+getSymbols("AAPL", from = "2024-01-01", to = "2025-01-01", auto.assign = TRUE)
 #> [1] "AAPL"
 
 aapl <- AAPL
 head(aapl)
 #>            AAPL.Open AAPL.High AAPL.Low AAPL.Close AAPL.Volume AAPL.Adjusted
 #> 2024-01-02    187.15    188.44   183.89     185.64    82488700      183.2648
-#> 2024-01-03    184.22    185.88   183.43     184.25    58414500      181.8926
+#> 2024-01-03    184.22    185.88   183.43     184.25    58414500      181.8925
 #> 2024-01-04    182.15    183.09   180.88     181.91    71983600      179.5825
 #> 2024-01-05    181.99    182.76   180.17     181.18    62379700      178.8618
 #> 2024-01-08    182.09    185.60   181.50     185.56    59144500      183.1858
